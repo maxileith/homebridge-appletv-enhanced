@@ -16,7 +16,7 @@
             "customType": "regex",
             "fileMatch": ["^package(-lock)?\\.json$"],
             "matchStrings": [
-                "\\\"engines\\\":[\\s\\n]*\\{[^\\{\\}]*\\\"homebridge\\\"[^\\{\\}]*\\\"node\\\":[\\s\\n]*\\\"\\^(?<currentValue>\\d+\\.\\d+\\.\\d+)\\s\\|\\|\\s^\\d+\\.\\d+\\.\\d+\\s\\|\\|\\s\\^\\d+\\.\\d+\\.\\d+\\\""
+                "\\\"engines\\\":[\\s\\n]*\\{[^\\{\\}]*\\\"homebridge\\\"[^\\{\\}]*\\\"node\\\":[\\s\\n]*\\\"\\^(?<currentValue>\\d+\\.\\d+\\.\\d+)\\s\\|\\|\\s\\^\\d+\\.\\d+\\.\\d+\\s\\|\\|\\s\\^\\d+\\.\\d+\\.\\d+\\\"[\\s\\S]*"
             ],
             "depNameTemplate": "node-26",
             "datasourceTemplate": "node-version"
@@ -25,7 +25,7 @@
             "customType": "regex",
             "fileMatch": ["^package(-lock)?\\.json$"],
             "matchStrings": [
-                "\\\"engines\\\":[\\s\\n]*\\{[^\\{\\}]*\\\"homebridge\\\"[^\\{\\}]*\\\"node\\\":[\\s\\n]*\\\"\\^\\d+\\.\\d+\\.\\d+\\s\\|\\|\\s^(?<currentValue>\\d+\\.\\d+\\.\\d+)\\s\\|\\|\\s\\^\\d+\\.\\d+\\.\\d+\\\""
+                "\\\"engines\\\":[\\s\\n]*\\{[^\\{\\}]*\\\"homebridge\\\"[^\\{\\}]*\\\"node\\\":[\\s\\n]*\\\"\\^\\d+\\.\\d+\\.\\d+\\s\\|\\|\\s\\^(?<currentValue>\\d+\\.\\d+\\.\\d+)\\s\\|\\|\\s\\^\\d+\\.\\d+\\.\\d+\\\"[\\s\\S]*"
             ],
             "depNameTemplate": "node-24",
             "datasourceTemplate": "node-version"
@@ -34,7 +34,7 @@
             "customType": "regex",
             "fileMatch": ["^package(-lock)?\\.json$"],
             "matchStrings": [
-                "\\\"engines\\\":[\\s\\n]*\\{[^\\{\\}]*\\\"homebridge\\\"[^\\{\\}]*\\\"node\\\":[\\s\\n]*\\\"\\^\\d+\\.\\d+\\.\\d+\\s\\|\\|\\s\\^\\d+\\.\\d+\\.\\d+\\s\\|\\|\\s\\^(?<currentValue>\\d+\\.\\d+\\.\\d+)\\\""
+                "\\\"engines\\\":[\\s\\n]*\\{[^\\{\\}]*\\\"homebridge\\\"[^\\{\\}]*\\\"node\\\":[\\s\\n]*\\\"\\^\\d+\\.\\d+\\.\\d+\\s\\|\\|\\s\\^\\d+\\.\\d+\\.\\d+\\s\\|\\|\\s\\^(?<currentValue>\\d+\\.\\d+\\.\\d+)\\\"[\\s\\S]*"
             ],
             "depNameTemplate": "node-22",
             "datasourceTemplate": "node-version"
@@ -58,7 +58,8 @@
         },
         {
             "matchDatasources": ["docker"],
-            "versioning": "azure-rest-api"
+            "versioning": "azure-rest-api",
+            "maxMajorIncrement": 1000000
         }
     ]
 }
