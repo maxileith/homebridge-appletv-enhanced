@@ -14,7 +14,7 @@ ifaddr==0.2.0
 miniaudio==1.73
 multidict==7.2.1
 propcache==0.5.4
-protobuf==7.36.2
+protobuf==7.37.0
 pyatv==0.18.0
 pycparser==3.12
 pydantic==2.14.2
