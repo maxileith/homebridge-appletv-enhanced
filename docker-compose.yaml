@@ -1,6 +1,6 @@
 services:
     homebridge:
-        image: homebridge/homebridge:2026-12-19
+        image: homebridge/homebridge:2026-12-22
         network_mode: host
         environment:
             APPLETV_ENHANCED_DEV: "true"
