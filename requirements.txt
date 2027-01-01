@@ -1,7 +1,7 @@
 aiohappyeyeballs==2.7.1
 aiohttp==3.14.5
 aiosignal==1.4.0
-annotated-types==0.8.0
+annotated-types==0.9.0
 attrs==26.1.0
 certifi==2026.10.23
 cffi==2.1.1
